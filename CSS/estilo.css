@@ -1,7 +1,205 @@
-*{
-    background-color: beige;
 
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-h1{
-    color:blue
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #090e2b, #172554, #312e81);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    color: white;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor-principal {
+    width: 100%;
+    max-width: 850px;
+}
+
+/* TARJETA DE PRESENTACIÓN */
+.tarjeta-presentacion {
+    background: rgba(255, 255, 255, 0.09);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+    animation: aparecer 1s ease;
+}
+
+/* ENCABEZADO */
+.encabezado {
+    text-align: center;
+    padding: 45px 25px 30px;
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+}
+
+.etiqueta {
+    display: inline-block;
+    padding: 8px 18px;
+    background: rgba(255, 255, 255, 0.18);
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.titulo-principal {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.subtitulo {
+    color: #e0e7ff;
+    font-size: 16px;
+}
+
+/* DATOS PERSONALES */
+.datos-personales {
+    text-align: center;
+    padding: 35px;
+}
+
+/* FOTO DE PERFIL */
+.foto-perfil {
+    width: 115px;
+    height: 115px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #38bdf8, #818cf8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 5px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.4);
+}
+
+.iniciales {
+    font-size: 38px;
+    font-weight: bold;
+    color: white;
+}
+
+/* NOMBRE Y DESCRIPCIÓN */
+.nombre-completo {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.descripcion {
+    color: #cbd5e1;
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+/* LÍNEA DIVISORIA */
+.linea-divisoria {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.2);
+    margin: 30px 0;
+}
+
+/* INFORMACIÓN PERSONAL */
+.informacion {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.dato {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+.dato:hover {
+    transform: translateY(-5px);
+    background: rgba(59, 130, 246, 0.25);
+    border-color: #60a5fa;
+}
+
+.icono {
+    font-size: 27px;
+}
+
+.detalle {
+    min-width: 0;
+}
+
+.titulo-dato {
+    color: #93c5fd;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.valor-dato {
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 5px;
+    overflow-wrap: anywhere;
+}
+
+/* PIE DE PÁGINA */
+.pie-pagina {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.2);
+    color: #cbd5e1;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* ANIMACIÓN */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* DISEÑO PARA CELULARES */
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .titulo-principal {
+        font-size: 23px;
+    }
+
+    .nombre-completo {
+        font-size: 22px;
+    }
+
+    .datos-personales {
+        padding: 25px 18px;
+    }
+
+    .informacion {
+        grid-template-columns: 1fr;
+    }
+
 }
